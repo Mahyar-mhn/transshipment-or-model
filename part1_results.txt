@@ -1,0 +1,27 @@
+============================================================
+PART 1: ALGORITHMIC SOLUTION (GREEDY HEURISTIC)
+============================================================
+
+Number of Inventories: 9
+
+Inventory Locations:
+  Position (9, 9): Setup Cost = $1400, Capacity = 105
+  Position (9, 14): Setup Cost = $1600, Capacity = 110
+  Position (12, 3): Setup Cost = $1500, Capacity = 95
+  Position (9, 5): Setup Cost = $1700, Capacity = 100
+  Position (12, 19): Setup Cost = $1700, Capacity = 100
+  Position (5, 12): Setup Cost = $1700, Capacity = 100
+  Position (8, 16): Setup Cost = $1800, Capacity = 90
+  Position (14, 5): Setup Cost = $1900, Capacity = 105
+  Position (17, 5): Setup Cost = $1600, Capacity = 110
+
+------------------------------------------------------------
+COST BREAKDOWN:
+------------------------------------------------------------
+Setup Cost:        $14,900.00
+Transport Cost:    $3,529,200.00
+Shortage Units:    85
+Penalty Cost:      $850,000.00
+
+TOTAL COST:        $4,394,100.00
+============================================================
